@@ -55,7 +55,7 @@ nav button.on{color:var(--ac);background:var(--bg)}
 <script>
 const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
 let tab='kasir',cat='Semua',cart={},method='Tunai',meja='',nid=1005;
-const SYNC_URL=''; // isi dengan URL Firebase Realtime Database Anda (opsional)
+const SYNC_URL='https://aplikasi-cafe-default-rtdb.asia-southeast1.firedatabase.app'; // isi dengan URL Firebase Realtime Database Anda (opsional)
 const ymd=n=>{const d=new Date(Date.now()-n*864e5);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 let menu=[
 {id:1,n:'Kopi Susu Gula Aren',c:'Kopi',p:22000,h:8000,s:40,on:1},
